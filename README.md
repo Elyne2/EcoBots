@@ -1,8 +1,8 @@
 # EcoBots
 
-Projet Informatique 1 – ECE ING1, groupe 05 : Elyne BOMMERT, Adam OBERT, Nuno OLIVEIRA.
+Projet Informatique 1 : ECE ING1, groupe 05 : Elyne BOMMERT, Adam OBERT, Nuno OLIVEIRA.
 
-Simulation en C (mode console) de la surveillance d'une réserve naturelle : un drone repère les déchets, des robots les ramassent et les rapportent au centre de collecte, en mode manuel ou automatique.
+Simulation en C de la surveillance d'une réserve naturelle : un drone repère les déchets, des robots les ramassent et les rapportent au centre de collecte, en mode manuel ou automatique.
 
 ## Fichiers
 
