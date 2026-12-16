@@ -21,3 +21,12 @@ Ouvrir `Code_final.cbp` dans Code::Blocks puis Build and run, ou en ligne de com
 gcc main.c simulation.c robots.c affichage.c affichage_console.c -o ecobots
 gcc tests.c simulation.c robots.c -o tests
 ```
+# Commandes :
+  Z Q S D     deplacer le drone
+  I J K L     deplacer le robot selectionne (mode manuel)
+  1 2 3       choisir le robot pilote
+  M           passer du mode manuel au mode automatique (et inversement)
+  Echap       quitter et afficher les statistiques
+
+Ecran : D drone, 1 2 3 robots (fond rouge = robot pilote, fond vert = robot charge),
+maison = centre, arbre = obstacle, helicoptere = drone, robot = robot (fond rouge : pilote, vert : charge), brique de jus/bocal/boulon = dechet plastique/verre/metal.
